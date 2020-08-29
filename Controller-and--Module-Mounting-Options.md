@@ -5,7 +5,7 @@ There are a multitude of options available for mounting both the controller and 
 ## Inexpensive mounting solutions
 
 * Zip tie mounting pad
-    ** Home Depot:  [https://www.homedepot.com/s/zip%2520tie%2520mount?NCNI-5](https://www.homedepot.com/s/zip%2520tie%2520mount?NCNI-5)
+    <p> Home Depot:  [https://www.homedepot.com/s/zip%2520tie%2520mount?NCNI-5](https://www.homedepot.com/s/zip%2520tie%2520mount?NCNI-5)
     ** Digikey:  https://www.digikey.com/products/en/cables-wires-management/cable-ties-holders-and-mountings/488?k=zip%20tie%20mount](https://www.digikey.com/products/en/cables-wires-management/cable-ties-holders-and-mountings/488?k=zip%20tie%20mount)
     ** Thingiverse:  [https://www.thingiverse.com/thing:1800896](https://www.thingiverse.com/thing:1800896)
 * mounting pad with push fit post (need link)
