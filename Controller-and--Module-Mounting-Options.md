@@ -12,4 +12,5 @@ There are a multitude of options available for mounting both the controller and 
 
 ## 3D Printed Brackets
 
-* Adam Welch released a 3D printed [mounting bracket](https://www.thingiverse.com/thing:4491372) over on Thingiverse that is simple and clean.
+* [Mounting bracket](https://www.thingiverse.com/thing:4491372) that is simple and clean from Adam Welch.
+* [Mount v1.3](https://www.thingiverse.com/thing:3844268) from Lanzecki.
